@@ -40,5 +40,8 @@
     "type": "git",
     "url": "https://github.com/AI-GrandFather/log-forensics-cli.git"
   },
-  "homepage": "https://github.com/AI-GrandFather/log-forensics-cli#readme"
+  "homepage": "https://github.com/AI-GrandFather/log-forensics-cli#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/log-forensics-cli/issues"
+  }
 }

@@ -1,5 +1,10 @@
 # log-forensics-cli
 
+[![CI](https://github.com/AI-GrandFather/log-forensics-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/log-forensics-cli/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 **Zero-dependency streaming log forensics engine for incident response.**
 
 Point it at raw or `.gz` production logs (NDJSON, Nginx/Apache Combined, Syslog RFC 3164/5424, or timestamped app logs) and get:
