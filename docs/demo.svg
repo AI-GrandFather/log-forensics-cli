@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 360" width="917" height="360" role="img" aria-label="Terminal output of log-forensics analyze app.ndjson">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;white-space:pre}.l{opacity:0;animation:a .15s ease-out forwards}@keyframes a{to{opacity:1}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="917" height="360" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="20" y="60" style="fill:#7ee787">$</text><text x="36.86" y="60" font-weight="700">log-forensics analyze app.ndjson</text>
+<g class="l" style="animation-delay:0.50s"><text x="20.0" y="92" textLength="345.6" lengthAdjust="spacingAndGlyphs">=== Log Forensics Summary: app.ndjson ===</text></g>
+<g class="l" style="animation-delay:0.55s"><text x="20.0" y="112" textLength="514.2" lengthAdjust="spacingAndGlyphs">Events: 4000 | Errors: 172 (4.3%) | P50/P95/P99: - / - / - ms</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="20.0" y="132" textLength="649.1" lengthAdjust="spacingAndGlyphs">Time Range: 2026-01-05T09:00:00.000Z -&gt; 2026-01-05T09:21:00.000Z | Bucket: 1m</text></g>
+<g class="l" style="animation-delay:0.65s"><text x="20.0" y="152" textLength="472.1" lengthAdjust="spacingAndGlyphs">Drain Compression: 172 error lines -&gt; 1 templates (172x)</text></g>
+<g class="l" style="animation-delay:0.70s"><text x="20.0" y="172" textLength="480.5" lengthAdjust="spacingAndGlyphs">Incident Windows Detected: 1 | Traces: 4000 (172 failing)</text></g>
+<g class="l" style="animation-delay:0.80s"><text x="20.0" y="212" textLength="202.3" lengthAdjust="spacingAndGlyphs">--- Incident Windows ---</text></g>
+<g class="l" style="animation-delay:0.85s"><text x="20.0" y="232" textLength="59.0" lengthAdjust="spacingAndGlyphs">[INC-1 </text><text x="79.0" y="232" textLength="67.4" lengthAdjust="spacingAndGlyphs" style="fill:#ff7b72" font-weight="700">CRITICAL</text><text x="146.4" y="232" textLength="750.3" lengthAdjust="spacingAndGlyphs">] 2026-01-05T09:13:00.000Z -&gt; 2026-01-05T09:14:00.000Z | signals=error_rate | maxZ=43.33 </text></g>
+<g class="l" style="animation-delay:0.95s"><text x="20.0" y="272" textLength="227.6" lengthAdjust="spacingAndGlyphs">--- Top Error Templates ---</text></g>
+<g class="l" style="animation-delay:1.00s"><text x="20.0" y="292" textLength="480.5" lengthAdjust="spacingAndGlyphs">id | count | sharePct | template                         </text></g>
+<g class="l" style="animation-delay:1.05s"><text x="20.0" y="312" textLength="480.5" lengthAdjust="spacingAndGlyphs">---+-------+----------+----------------------------------</text></g>
+<g class="l" style="animation-delay:1.10s"><text x="20.0" y="332" textLength="480.5" lengthAdjust="spacingAndGlyphs">T1 | 172   | 100      | payment gateway timeout after &lt;*&gt;</text></g>
+</svg>

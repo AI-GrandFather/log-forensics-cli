@@ -1,6 +1,6 @@
 {
   "name": "log-forensics-cli",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency streaming log forensics engine with Drain template clustering, Z-score/EWMA anomaly detection, distributed trace reconstruction, pipe-query analytics, and interactive HTML postmortem reports.",
   "type": "module",
   "bin": {
@@ -43,5 +43,12 @@
   "homepage": "https://github.com/AI-GrandFather/log-forensics-cli#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/log-forensics-cli/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }

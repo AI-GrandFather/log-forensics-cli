@@ -19,6 +19,16 @@ No Elasticsearch. No Docker stack. No `node_modules`. Just Node.js 20+.
 
 ---
 
+![Terminal demo of log-forensics-cli](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/log-forensics-cli analyze app.ndjson
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Quick Start
 
 ```bash

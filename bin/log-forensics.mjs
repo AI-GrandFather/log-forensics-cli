@@ -9,7 +9,7 @@ import { runQuery, formatTable } from "../src/query.mjs";
 import { analyzeLogFile } from "../src/analyzer.mjs";
 import { renderHtmlReport } from "../src/report-html.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`log-forensics v${VERSION} — Zero-Dependency Streaming Log Forensics Engine
