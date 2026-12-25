@@ -1,0 +1,44 @@
+{
+  "name": "log-forensics-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency streaming log forensics engine with Drain template clustering, Z-score/EWMA anomaly detection, distributed trace reconstruction, pipe-query analytics, and interactive HTML postmortem reports.",
+  "type": "module",
+  "bin": {
+    "log-forensics": "./bin/log-forensics.mjs"
+  },
+  "exports": {
+    ".": "./src/analyzer.mjs",
+    "./parsers": "./src/parsers.mjs",
+    "./drain": "./src/drain.mjs",
+    "./anomaly": "./src/anomaly.mjs",
+    "./trace": "./src/trace.mjs",
+    "./query": "./src/query.mjs",
+    "./report-html": "./src/report-html.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "start": "node bin/log-forensics.mjs --help"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "log-analysis",
+    "log-forensics",
+    "incident-response",
+    "sre",
+    "drain-algorithm",
+    "anomaly-detection",
+    "distributed-tracing",
+    "ndjson",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/log-forensics-cli.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/log-forensics-cli#readme"
+}
