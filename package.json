@@ -4,7 +4,7 @@
   "description": "Zero-dependency streaming log forensics engine with Drain template clustering, Z-score/EWMA anomaly detection, distributed trace reconstruction, pipe-query analytics, and interactive HTML postmortem reports.",
   "type": "module",
   "bin": {
-    "log-forensics": "./bin/log-forensics.mjs"
+    "log-forensics": "bin/log-forensics.mjs"
   },
   "exports": {
     ".": "./src/analyzer.mjs",
@@ -38,7 +38,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/log-forensics-cli.git"
+    "url": "git+https://github.com/AI-GrandFather/log-forensics-cli.git"
   },
   "homepage": "https://github.com/AI-GrandFather/log-forensics-cli#readme",
   "bugs": {
